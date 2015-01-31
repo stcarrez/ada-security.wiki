@@ -7,7 +7,7 @@ as well as [http://oauth.net/2/ OAuth 2.0] protocol.
   * A user is authenticated in the application.  Authentication can be based on OpenID, OAuth or another system.
   * A security context holds the contextual information that allows the security policy manager to verify that the user is allowed to access the protected resource according to the policy rules.
 
-[http://ada-security.googlecode.com/svn/wiki/AdaSecurity.jpg]
+[[images/AdaSecurity.jpg]]
 
 The Ada Security framework is used in [http://code.google.com/p/ada-awa/ Ada Web Application] and [http://code.google.com/p/ada-asf/ Ada Server Faces] for the protection of web pages.
 
