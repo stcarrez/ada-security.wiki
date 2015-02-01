@@ -3,11 +3,6 @@ and enforce security policies.  This framework allows users to authenticate by u
 [http://openid.net/specs/openid-authentication-2_0.html OpenID Authentication 2.0]
 as well as [http://oauth.net/2/ OAuth 2.0] protocol.
 
-# Header 1
-## Header 2
-### Header 3
-#### Header 4
-
   * A security policy manager defines and implements the set of security rules that specify how to protect the system or the resources.
   * A user is authenticated in the application.  Authentication can be based on OpenID, OAuth or another system.
   * A security context holds the contextual information that allows the security policy manager to verify that the user is allowed to access the protected resource according to the policy rules.
