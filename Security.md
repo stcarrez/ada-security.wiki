@@ -1,6 +1,6 @@
 # Security
 
-### Introduction
+## Introduction
 The <tt>Security</tt> package provides a security framework that allows
 an application to use OpenID or OAuth security frameworks.  This security
 framework was first developed within the Ada Server Faces project.
@@ -9,26 +9,26 @@ security package.
 
 The security framework uses the following abstractions:
 
-## Policy and policy manager
+### Policy and policy manager
 The <tt>Policy</tt> defines and implements the set of security rules that specify how to
 protect the system or resources.  The <tt>Policy_Manager</tt> maintains the security policies.
 
-## Principal
+### Principal
 The <tt>Principal</tt> is the entity that can be authenticated.  A principal is obtained
 after successful authentication of a user or of a system through an authorization process.
 The OpenID or OAuth authentication processes generate such security principal.
 
-## Permission
+### Permission
 The <tt>Permission</tt> represents an access to a system or application resource.
 A permission is checked by using the security policy manager.  The policy manager uses a
 security controller to enforce the permission.
 
-## Security Context
+### Security Context
 The <tt>Security_Context</tt> holds the contextual information that the security controller
 can use to verify the permission.  The security context is associated with a principal and
 a set of policy context.
 
-### Overview
+## Overview
 An application will create a security policy manager and register one or several security
 policies (yellow).  The framework defines a simple role based security policy and an URL
 security policy intended to provide security in web applications.  The security policy manager
@@ -51,40 +51,40 @@ and it will ask a security controller to verify the permission.
 The framework allows an application to plug its own security policy, its own policy context,
 its own principal and authentication mechanism.
 
-### Permission
+## Permission
 The <b>Security.Permissions</b> package defines the different permissions that can be
 checked by the access control manager.  An application should declare each permission
 by instantiating the <tt>Definition</tt> package:
 
 ```
-  package Perm_Create_Workspace is new Security.Permissions.Definition ("create-workspace");
+package Perm_Create_Workspace is new Security.Permissions.Definition ("create-workspace");
 ```
 
 This declares a permission that can be represented by "<tt>create-workspace</tt>" in
 configuration files.  In Ada, the permission is used as follows:
 
 ```
-   Perm_Create_Workspace.Permission
+ Perm_Create_Workspace.Permission
 ```
 
-### Principal
+## Principal
 A principal is created by using either the [Security_Auth OpenID],
 the [Security_OAuth OAuth] or another authentication mechanism.  The authentication produces
 an object that must implement the <tt>Principal</tt> interface.  For example:
 
 ```
-  P : Security.Auth.Principal_Access := Security.Auth.Create_Principal (Auth);
+P : Security.Auth.Principal_Access := Security.Auth.Create_Principal (Auth);
 ```
 
 or
 
 ```
-  P : Security.OAuth.Clients.Access_Token_Access := Security.OAuth.Clients.Create_Access_Token
+P : Security.OAuth.Clients.Access_Token_Access := Security.OAuth.Clients.Create_Access_Token
 ```
 
 The principal is then stored in a security context.
 
-### Security Context
+## Security Context
 The security context provides contextual information for a security controller to
 verify that a permission is granted.
 This security context is used as follows:
@@ -97,24 +97,24 @@ This security context is used as follows:
 For example the security context is declared as follows:
 
 ```
-  Context : Security.Contexts.Security_Context;
+Context : Security.Contexts.Security_Context;
 ```
 
 A security policy and a principal must be set in the security context.  The security policy
 defines the rules that govern the security and the principal identifies the current user.
 
 ```
-  Context.Set_Context (Policy_Manager, P);
+Context.Set_Context (Policy_Manager, P);
 ```
 
 A permission is checked by using the <tt>Has_Permission</tt> operation:
 
 ```
-  if Security.Contexts.Has_Permission (Perm_Create_Workspace.Permission) then
-    -- Granted
-  else
-    -- Denied
-  end if;
+if Security.Contexts.Has_Permission (Perm_Create_Workspace.Permission) then
+  -- Granted
+else
+  -- Denied
+end if;
 ```
 
 [Security_Policies Security Policies]
