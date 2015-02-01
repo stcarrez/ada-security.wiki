@@ -117,9 +117,9 @@ else
 end if;
 ```
 
-[Security_Policies Security Policies]
-[Security_Auth OpenID]
-[Security_OAuth OAuth]
+[[Security Policies|Security_Policies ]
+[[OpenID|Security_Auth ]
+[[OAuth|Security_OAuth ]
 
 
 ----
