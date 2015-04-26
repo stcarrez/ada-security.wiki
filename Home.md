@@ -1,7 +1,7 @@
 Ada Security provides a security framework which allows applications to define
 and enforce security policies.  This framework allows users to authenticate by using
 [OpenID Authentication 2.0](http://openid.net/specs/openid-authentication-2_0.html)
-as well as [http://oauth.net/2/ OAuth 2.0] protocol.
+as well as [OAuth 2.0](http://oauth.net/2/) protocol.
 
   * A security policy manager defines and implements the set of security rules that specify how to protect the system or the resources.
   * A user is authenticated in the application.  Authentication can be based on OpenID, OAuth or another system.
