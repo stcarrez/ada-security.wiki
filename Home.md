@@ -46,26 +46,26 @@ It provides a simple web authentication demo on top of [Ada Web Server](http://l
 
 Build with the following commands:
 
-...
+```
    ./configure
    make
-...
+```
 
    
 The unit tests are built and executed by the following command:
-...
+```
    make test
-...
+```
 
 The AWS demo can be built by using:
-...
+```
    gnatmake -Psamples
-...
+```
 
 ## Installation
 
 The installation on Ubuntu or Debian-based system is possible by using
 the *install* target:
-...
+```
    sudo make install
-...
+```
