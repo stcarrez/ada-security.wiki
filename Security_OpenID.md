@@ -12,7 +12,7 @@ There are basically two steps that an application must implement:
   * <b>Discovery</b>: to resolve and use the OpenID provider and redirect the user to the provider authentication form.
   * <b>Verify</b>: to decode the authentication and check its result.
 
-[http://ada-security.googlecode.com/svn/wiki/OpenID.png]
+[[images/OpenID.png]]
 
 The authentication process is the following:
 
