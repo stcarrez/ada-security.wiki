@@ -1,7 +1,7 @@
 Ada Security provides a security framework which allows applications to define
 and enforce security policies.  This framework allows users to authenticate by using
-[http://openid.net/specs/openid-authentication-2_0.html OpenID Authentication 2.0]
-as well as [http://oauth.net/2/ OAuth 2.0] protocol.
+[OpenID Authentication 2.0](http://openid.net/specs/openid-authentication-2_0.html)
+as well as [OAuth 2.0](http://oauth.net/2/) protocol.
 
   * A security policy manager defines and implements the set of security rules that specify how to protect the system or the resources.
   * A user is authenticated in the application.  Authentication can be based on OpenID, OAuth or another system.
@@ -9,11 +9,11 @@ as well as [http://oauth.net/2/ OAuth 2.0] protocol.
 
 [[images/AdaSecurity.jpg]]
 
-The Ada Security framework is used in [http://code.google.com/p/ada-awa/ Ada Web Application] and [http://code.google.com/p/ada-asf/ Ada Server Faces] for the protection of web pages.
+The Ada Security framework is used in [Ada Web Application](https://github.com/stcarrez/ada-awa/) and [Ada Server Faces](https://github.com/stcarrez/ada-asf/) for the protection of web pages.
 
-The framework uses the [http://code.google.com/p/ada-util Ada Utility Library].
+The framework uses the [Ada Utility Library](https://github.com/stcarrez/ada-util/).
 
-It provides a simple web authentication demo on top of [http://libre.adacore.com/libre/tools/aws/ Ada Web Server].
+It provides a simple web authentication demo on top of [Ada Web Server](http://libre.adacore.com/libre/tools/aws/ ).
 
 ## NEWS
 
@@ -46,26 +46,26 @@ It provides a simple web authentication demo on top of [http://libre.adacore.com
 
 Build with the following commands:
 
-...
+```
    ./configure
    make
-...
+```
 
    
 The unit tests are built and executed by the following command:
-...
+```
    make test
-...
+```
 
 The AWS demo can be built by using:
-...
+```
    gnatmake -Psamples
-...
+```
 
 ## Installation
 
 The installation on Ubuntu or Debian-based system is possible by using
 the *install* target:
-...
+```
    sudo make install
-...
+```
