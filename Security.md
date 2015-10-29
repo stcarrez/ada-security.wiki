@@ -41,7 +41,7 @@ A user is authenticated through an authentication system which creates a <tt>Pri
 instance that identifies the user (green).  The security framework provides two authentication
 systems: OpenID and OAuth.
 
-[http://ada-security.googlecode.com/svn/wiki/ModelOverview.png]
+[[|images/ModelOverview.png]]]
 
 When a permission must be enforced, a security context is created and linked to the
 <tt>Principal</tt> instance (blue).  Additional security policy context can be added depending
@@ -68,8 +68,8 @@ configuration files.  In Ada, the permission is used as follows:
 ```
 
 ## Principal
-A principal is created by using either the [Security_Auth OpenID],
-the [Security_OAuth OAuth] or another authentication mechanism.  The authentication produces
+A principal is created by using either the [[OpenID|Security_Auth ]],
+the [[OAuth|Security_OAuth ]] or another authentication mechanism.  The authentication produces
 an object that must implement the <tt>Principal</tt> interface.  For example:
 
 ```
