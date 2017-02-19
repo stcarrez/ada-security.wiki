@@ -4,6 +4,7 @@
 The <tt>Security</tt> package provides a security framework that allows
 an application to use OpenID or OAuth security frameworks.  This security
 framework was first developed within the Ada Server Faces project.
+It was moved to a separate project so that it can easyly be used with AWS.
 This package defines abstractions that are close or similar to Java
 security package.
 
@@ -39,7 +40,7 @@ an application starts.
 
 A user is authenticated through an authentication system which creates a <tt>Principal</tt>
 instance that identifies the user (green).  The security framework provides two authentication
-systems: OpenID and OAuth.
+systems: OpenID and OAuth 2.0 OpenID Connect.
 
 ![](images/ModelOverview.png)
 
